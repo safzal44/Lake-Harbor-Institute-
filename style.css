@@ -280,7 +280,7 @@ ul {
     top: 0;
     left: 0;
     width: 100%;
-    z-index: 1000;
+    z-index: 1060;
     background-color: rgba(255, 255, 255, 0.85);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
@@ -1940,22 +1940,44 @@ ul {
 }
 
 @media (max-width: 640px) {
+    .container {
+        padding: 0 16px;
+    }
+    
     .section-padding {
-        padding: 60px 0;
+        padding: 50px 0;
+    }
+    
+    .section-header {
+        margin-bottom: 36px;
+    }
+    
+    .section-header h2 {
+        font-size: 2rem;
+        line-height: 1.25;
     }
     
     .hero-section {
-        padding: 130px 0 60px 0;
+        padding: 120px 0 50px 0;
     }
     
     .hero-content h1 {
-        font-size: 2.2rem;
+        font-size: 2.1rem;
+        line-height: 1.2;
+        letter-spacing: -0.5px;
+        margin-bottom: 16px;
+    }
+    
+    .hero-lead {
+        font-size: 1.05rem;
+        margin-bottom: 28px;
     }
     
     .hero-ctas {
         flex-direction: column;
         width: 100%;
         gap: 12px;
+        margin-bottom: 40px;
     }
     
     .hero-ctas .btn {
@@ -1964,20 +1986,71 @@ ul {
     
     .hero-stats-grid {
         grid-template-columns: 1fr;
-        gap: 16px;
+        gap: 14px;
+    }
+    
+    .hero-stat-card {
+        padding: 14px 18px;
+    }
+    
+    /* Swap Welcomes order so letter text appears first, and portrait below it */
+    .welcome-grid {
+        display: flex;
+        flex-direction: column-reverse;
+        gap: 40px;
+    }
+    
+    .welcome-image-wrapper {
+        position: relative;
+        top: 0;
+    }
+    
+    .founder-img {
+        height: 320px;
+    }
+    
+    .accordion-trigger {
+        font-size: 0.95rem;
+        padding: 14px 0;
+    }
+    
+    .accordion-content p {
+        font-size: 0.9rem;
+        line-height: 1.6;
     }
     
     .pillars-grid {
         grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .pillar-card {
+        padding: 30px 20px;
     }
     
     .partner-card {
-        padding: 24px;
+        padding: 28px 20px;
     }
     
     .partner-header {
         flex-direction: column;
         text-align: center;
+        gap: 14px;
+        margin-bottom: 24px;
+        padding-bottom: 18px;
+    }
+    
+    .partner-body {
+        font-size: 0.95rem;
+    }
+    
+    .highlight-info-box {
+        padding: 16px 18px;
+        margin-bottom: 20px;
+    }
+    
+    .accreditation-details ul {
+        margin-bottom: 24px;
     }
     
     .partner-footer-meta {
@@ -1985,6 +2058,7 @@ ul {
         gap: 16px;
         align-items: center;
         text-align: center;
+        padding-top: 18px;
     }
     
     .partner-footer-meta p {
@@ -1992,28 +2066,49 @@ ul {
     }
     
     .bio-card-inner {
-        padding: 24px;
+        padding: 28px 20px;
+    }
+    
+    .bio-title-area h3 {
+        font-size: 1.6rem;
+    }
+    
+    .bio-content-text {
+        font-size: 0.95rem;
     }
     
     .bio-highlights {
         flex-direction: column;
-        gap: 16px;
+        gap: 14px;
+        padding-top: 18px;
+        margin-top: 18px;
+    }
+    
+    .gallery-showcase {
+        padding: 28px 20px;
+    }
+    
+    .gallery-img-container {
+        height: 200px;
     }
     
     .contact-form-box {
-        padding: 24px;
+        padding: 28px 20px;
     }
     
     .contact-info-panel {
-        padding: 30px 24px;
+        padding: 32px 20px;
     }
     
     .affiliation-logos {
         flex-direction: column;
+        gap: 16px;
+        padding-top: 20px;
     }
     
     .footer-links-grid {
         grid-template-columns: 1fr;
+        gap: 24px;
     }
     
     .footer-bottom {
