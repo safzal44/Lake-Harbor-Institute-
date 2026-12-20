@@ -90,7 +90,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // --- ScrollSpy: Active Navigation Links on Scroll ---
     const sections = document.querySelectorAll('section[id]');
-    const navLinks = document.querySelectorAll('.nav-link');
+    const navLinks = document.querySelectorAll('.nav-link[href^="#"]');
+    const isHomePage = !!document.querySelector('.hero-section');
 
     const scrollSpy = () => {
         const scrollPosition = window.scrollY + 120; // offset matching header height
@@ -113,10 +114,11 @@ document.addEventListener('DOMContentLoaded', () => {
         // Special case for Home (scrolled to top)
         if (window.scrollY < 100) {
             navLinks.forEach(link => link.classList.remove('active'));
-            document.querySelector('.nav-link[href="#"]').classList.add('active');
+            const homeLink = document.querySelector('.nav-link[href="#"]');
+            if (homeLink) homeLink.classList.add('active');
         }
     };
-    window.addEventListener('scroll', scrollSpy);
+    if (isHomePage) window.addEventListener('scroll', scrollSpy);
 
     // --- Contact Form Submission Handler ---
     const contactForm = document.getElementById('inquiryForm');
